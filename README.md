@@ -50,7 +50,7 @@ The project was developed to explore Unity's tools for game development.
 ## 👨‍💻 Team
 
 - André Victor Gonçalves Nascimento
-- João Gabriel Corria Neves
+- João Gabriel Correia Neves
 - Pietro Campos de Sousa
 
 ---
