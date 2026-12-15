@@ -4,6 +4,8 @@
 </h1>
 
 > A 2D rhythm game developed in Unity for the 33rd META (CEFET-MG, 2024), where players fight enemies by attacking in sync with the beat.
+>
+> 🏆 **3rd place — Didactic Model, 33rd META (CEFET-MG, 2024)**
 
 ---
 
@@ -28,12 +30,12 @@ The project was developed to explore Unity's tools for game development.
 ## ✨ Features
 
 - Beat-synchronized gameplay
-- Key Binding
+- Configurable key bindings
 - Score system
 - Health system
 - Multiple songs
 - End game screens
-- Pixel art Animations
+- Pixel-art animations
 
 ---
 
